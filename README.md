@@ -5,7 +5,7 @@
 <!-- 🔥 Animated Typing Intro -->
 
 
-# Hi 👋, I'm Chaitanya Nikumbh
+# Hi, I'm Chaitanya Nikumbh
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?lines=3rd+Year+B.Tech+CSE+Student;+Java;Python+Developer;Future+Software+Engineer&center=true&width=500&height=50">
